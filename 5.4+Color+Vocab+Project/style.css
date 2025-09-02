@@ -1,0 +1,24 @@
+img{
+    height: 200px;
+    width: 200px;
+}
+
+#red{
+    color:red;
+}
+#yellow{
+    color:yellow;
+}
+#green{
+    color: green;
+}
+#blue{
+    color:rgb(57, 152, 206);
+}
+#orange{
+    color:rgb(228, 159, 62);
+}
+
+.color-title{
+    font-weight: normal;
+}
